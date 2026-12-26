@@ -1,0 +1,25 @@
+name: CI
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    name: Pipeline, API and browser tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: cp .env.example .env
+      - run: docker compose build app
+      - run: docker compose up -d --wait db
+      - run: docker compose exec -T db psql -U outreach -c "CREATE DATABASE outreach_test"
+      - run: >-
+          docker compose run --rm -T -e TEST_DATABASE_URL=postgresql+psycopg://outreach:change-me@db/outreach_test
+          --entrypoint python app -m pytest -q -p no:cacheprovider tests
+      - run: sh tests/sample_app.sh
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: npm ci && npx playwright install --with-deps chromium && SAMPLE="$GITHUB_WORKSPACE/output/sample" npm test
+        working-directory: web

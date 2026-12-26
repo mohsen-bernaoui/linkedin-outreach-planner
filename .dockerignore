@@ -1,0 +1,15 @@
+# Allow-list: only code goes into the image. Personal data never does.
+*
+!requirements.txt
+!src
+!tests
+!examples
+**/__pycache__
+**/*.csv
+**/*.xlsx
+**/*.pdf
+!web
+web/node_modules
+web/dist
+web/test-results
+web/playwright-report

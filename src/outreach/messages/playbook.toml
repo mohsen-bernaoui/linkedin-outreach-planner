@@ -1,0 +1,118 @@
+# How to talk to each person, and ready answers to their replies. Shown on the Playbook sheet.
+
+[[role]]
+name = "Tech recruiter"
+cares = "Your stack, where you are, whether you need a work permit."
+lead = "Stack in one line, then location and permit."
+ask = "Are you hiring? Attach the CV."
+avoid = "A life story. Asking for 'any opportunity'."
+
+[[role]]
+name = "HR / talent"
+cares = "Who owns the role and whether you fit the basics."
+lead = "Your role title and that you are open to remote or relocation."
+ask = "Do you handle tech hiring, or who does?"
+avoid = "Deep technical detail."
+
+[[role]]
+name = "Agency"
+cares = "Roles they must fill now; candidates they can place."
+lead = "Stack, location, and whether you need sponsorship."
+ask = "Which roles are you filling?"
+avoid = "Hiding the permit question. It only wastes both sides' time."
+
+[[role]]
+name = "Tech leader"
+cares = "What you have built and whether you can ship."
+lead = "One concrete thing you built and what it does."
+ask = "Is your team adding developers?"
+avoid = "Attaching the CV unasked; listing every tool."
+
+[[role]]
+name = "Executive at tech firm"
+cares = "Results, in very few words."
+lead = "What you delivered."
+ask = "Is the team hiring, or who should I ask?"
+avoid = "Long messages."
+
+[[role]]
+name = "Developer"
+cares = "Peer talk. They can refer you."
+lead = "Shared stack or their company."
+ask = "Is your team hiring, or who would you suggest?"
+avoid = "Asking for a referral as if they owe it."
+
+[[role]]
+name = "Data / AI engineer"
+cares = "The problem you worked on."
+lead = "The project closest to their work."
+ask = "Is your team hiring, or who should I ask?"
+avoid = "Claiming research experience."
+
+[[role]]
+name = "IT consultant"
+cares = "Client missions to staff."
+lead = "Full-stack incl. Java/Spring Boot and Angular."
+ask = "Who hires for missions?"
+avoid = "Saying you only want remote."
+
+[[role]]
+name = "Founder"
+cares = "Getting something built without hiring."
+lead = "A feature that keeps being postponed."
+ask = "Two lines on it, and you say how you would build it."
+avoid = "Asking for a job in the same message."
+
+[[role]]
+name = "Executive / other"
+cares = "Little time, not their job."
+lead = "One line on who you are."
+ask = "Who hires developers there?"
+avoid = "Sending a CV."
+
+[[role]]
+name = "No job message"
+cares = "Students, academics and people with no title."
+lead = "No job message."
+ask = "Nothing."
+avoid = "Spending one of your 30 daily messages here."
+
+[[reply]]
+when = "They ask for your CV"
+EN = "Thanks {name}. Here is my CV. Which role do you have in mind, so I can point to the relevant work?"
+FR = "Merci {name}. Voici mon CV. Quel poste avez-vous en tête, pour que je vous indique les projets pertinents ?"
+
+[[reply]]
+when = "Not hiring now"
+EN = "Understood, thanks for telling me. May I check back in a few months? If you know a team that is hiring, a name would help."
+FR = "Compris, merci de me l'avoir dit. Puis-je revenir vers vous dans quelques mois ? Si vous connaissez une équipe qui recrute, un nom m'aiderait."
+
+[[reply]]
+when = "EU work permit required"
+EN = "I would need a work permit in the EU. If you can't sponsor, I can also work remotely as a contractor. Would either be possible?"
+FR = "J'aurais besoin d'une autorisation de travail dans l'UE. Sans sponsoring possible, je peux aussi travailler à distance en prestation. L'une des deux options est-elle envisageable ?"
+
+[[reply]]
+when = "Wrong person"
+EN = "No problem. Who handles developer hiring, so I can write to the right person?"
+FR = "Pas de souci. Qui s'occupe du recrutement des développeurs, pour que j'écrive à la bonne personne ?"
+
+[[reply]]
+when = "Apply on the website"
+EN = "Will do. Which posting should I apply to, and may I mention that we spoke?"
+FR = "Je m'en occupe. Sur quelle offre dois-je postuler, et puis-je dire que nous avons échangé ?"
+
+[[reply]]
+when = "Salary expectation"
+EN = "I'm flexible and want to match the role and country. What range have you set for it?"
+FR = "Je suis flexible et je veux être cohérent avec le poste et le pays. Quelle fourchette avez-vous prévue ?"
+
+[[reply]]
+when = "Do you speak German?"
+EN = "No, I work in English and French. Do you have roles where that is enough?"
+FR = "Non, je travaille en anglais et en français. Avez-vous des postes où cela suffit ?"
+
+[[reply]]
+when = "They keep your profile in mind"
+EN = "Thank you, I appreciate it. I'll check back in a few weeks."
+FR = "Merci beaucoup. Je reviendrai vers vous dans quelques semaines."

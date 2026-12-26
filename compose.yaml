@@ -1,0 +1,50 @@
+x-app: &app
+  image: linkedin-outreach-planner
+  volumes:
+    - ./data:/app/data:ro        # your files are never changed
+    - ./output:/app/output
+    - ./docs:/app/docs:ro
+  environment:
+    - TZ=${TZ:-UTC}
+    - DATABASE_URL=postgresql+psycopg://outreach:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}@db/outreach
+    - OUTREACH_START=${OUTREACH_START:-}
+    - OUTREACH_RESUME_PREFIX=${OUTREACH_RESUME_PREFIX:-}
+    - CHOCODATA_API_KEY=${CHOCODATA_API_KEY:-}
+    - TAVILY_API_KEY=${TAVILY_API_KEY:-}
+    - SERPAPI_API_KEY=${SERPAPI_API_KEY:-}
+  depends_on:
+    db:
+      condition: service_healthy
+
+services:
+  db:
+    image: postgres:18-alpine
+    restart: unless-stopped
+    # no ports: only the app, inside Docker, can reach it
+    environment:
+      POSTGRES_USER: outreach
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: outreach
+    volumes:
+      - pgdata:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U outreach -d outreach"]
+      interval: 3s
+      retries: 20
+
+  app:
+    <<: *app
+    build: .
+    command: serve
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8000:8000"    # this computer only
+
+  watch:
+    <<: *app
+    pull_policy: never
+    command: watch
+    restart: unless-stopped
+
+volumes:
+  pgdata:

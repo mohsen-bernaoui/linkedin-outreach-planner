@@ -1,0 +1,70 @@
+# Starting points. Make them yours before the first build; afterwards edit the Templates sheet.
+# {name} {company} {job} {skill1} {skill2} {project} {month} {year} are filled in automatically.
+
+["Recruiter"]
+EN = "Hi {name}, are you recruiting software developers at the moment? I build web applications and I'm looking for my next role. I can send my CV if something fits. Thanks"
+FR = "Bonjour {name}, recrutez-vous des développeurs en ce moment ? Je développe des applications web et je cherche mon prochain poste. Je peux vous envoyer mon CV si un poste correspond. Merci"
+
+["Hiring manager"]
+EN = "Hi {name}, is your team at {company} adding developers soon? I build web applications end to end and would like to hear what you are working on. Thanks"
+FR = "Bonjour {name}, votre équipe chez {company} prévoit-elle de recruter des développeurs ? Je développe des applications web de bout en bout et j'aimerais savoir sur quoi vous travaillez. Merci"
+
+["Developer"]
+EN = "Hi {name}, I see you work at {company}. I'm looking for a developer role. Is your team hiring, or is there someone you'd suggest I contact? Thanks"
+FR = "Bonjour {name}, je vois que vous travaillez chez {company}. Je cherche un poste de développeur. Votre équipe recrute-t-elle, ou qui me conseillez-vous de contacter ? Merci"
+
+["Founder"]
+EN = "Hi {name}, is there a feature at {company} that keeps getting postponed? I build web applications and I'm happy to say how I'd approach it. Thanks"
+FR = "Bonjour {name}, y a-t-il chez {company} une fonctionnalité sans cesse repoussée ? Je développe des applications web et je peux vous dire comment je m'y prendrais. Merci"
+
+["Open job"]
+EN = "Hi {name}, I saw {company} is hiring a {job}. The posting asks for {skill1} and {skill2}, which I used on {project}. Are you the right person for this role? Thanks"
+FR = "Bonjour {name}, j'ai vu que {company} recrute un(e) {job}. L'annonce demande {skill1} et {skill2}, que j'ai utilisés sur {project}. Êtes-vous la bonne personne pour ce poste ? Merci"
+
+["Follow-up 1"]
+EN = "Hi {name}, a short follow-up to my last message. If a developer role opens, could you keep me in mind? Thanks"
+FR = "Bonjour {name}, une courte relance après mon dernier message. Si un poste de développeur s'ouvre, pourriez-vous penser à moi ? Merci"
+
+["Last note"]
+EN = "Hi {name}, last note from me so I don't fill your inbox. If a developer role comes up later, I'd be glad to hear from you. All the best"
+FR = "Bonjour {name}, dernier message de ma part pour ne pas encombrer votre messagerie. Si un poste de développeur se présente plus tard, je serai ravi d'avoir de vos nouvelles. Bien à vous"
+
+["Open door check-in"]
+EN = "Hi {name}, you kindly said you'd keep my profile in mind. Has anything opened up for a developer since we last spoke? Thanks"
+FR = "Bonjour {name}, vous m'aviez dit garder mon profil en tête. Un poste de développeur s'est-il ouvert depuis notre dernier échange ? Merci"
+
+["HR"]
+EN = "Hi {name}, do you handle tech hiring at {company}, or is there a colleague I should talk to? I'm a developer looking for a new role. Thanks"
+FR = "Bonjour {name}, est-ce vous qui gérez le recrutement tech chez {company}, ou un collègue ? Je suis développeur et je cherche un nouveau poste. Merci"
+
+["Agency"]
+EN = "Hi {name}, which developer roles are you filling right now? I can send my CV if one matches. Thanks"
+FR = "Bonjour {name}, sur quels postes de développeur travaillez-vous en ce moment ? Je peux envoyer mon CV si l'un d'eux correspond. Merci"
+
+["Data AI"]
+EN = "Hi {name}, I see you work on data and AI at {company}. I'm looking for that kind of work. Is your team hiring, or who should I ask? Thanks"
+FR = "Bonjour {name}, vous travaillez sur la data et l'IA chez {company}. Je cherche ce type de poste. Votre équipe recrute-t-elle, ou à qui m'adresser ? Merci"
+
+["Consultant"]
+EN = "Hi {name}, is {company} taking on developers for client missions? Who handles that on your side? Thanks"
+FR = "Bonjour {name}, {company} recrute-t-elle des développeurs pour des missions ? Qui s'en occupe chez vous ? Merci"
+
+["Referral"]
+EN = "Hi {name}, who hires developers at {company}? A name would help me a lot. Thanks"
+FR = "Bonjour {name}, qui recrute les développeurs chez {company} ? Un nom m'aiderait beaucoup. Merci"
+
+["Applied recently"]
+EN = "Hi {name}, I applied for the {job} role at {company} in {month}. Do you know who is handling it? Thanks"
+FR = "Bonjour {name}, j'ai postulé au poste {job} chez {company} en {month}. Savez-vous qui s'en occupe ? Merci"
+
+["Applied long ago"]
+EN = "Hi {name}, I applied to {company} in {year} and I'm still interested. Is the team hiring developers now? Thanks"
+FR = "Bonjour {name}, j'avais postulé chez {company} en {year} et l'entreprise m'intéresse toujours. L'équipe recrute-t-elle des développeurs ? Merci"
+
+["Closed job"]
+EN = "Hi {name}, I saw {company} was looking for a {job}. That posting has closed. Is the team still hiring developers, or expecting to soon? Thanks"
+FR = "Bonjour {name}, j'ai vu que {company} cherchait un(e) {job}. L'annonce est close. L'équipe recrute-t-elle encore des développeurs, ou bientôt ? Merci"
+
+["Endorsed"]
+EN = "Hi {name}, thanks again for the endorsements. I'm looking for a developer role. Is {company} hiring, and would you be comfortable referring me?"
+FR = "Salut {name}, merci encore pour les recommandations. Je cherche un poste de développeur. {company} recrute ? Tu serais d'accord pour me recommander ?"

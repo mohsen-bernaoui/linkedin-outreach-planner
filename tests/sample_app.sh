@@ -11,9 +11,10 @@ PW=$(grep ^POSTGRES_PASSWORD .env | cut -d= -f2)
 docker compose up -d --wait db
 docker stop outreach-sample >/dev/null 2>&1 || true
 while docker inspect outreach-sample >/dev/null 2>&1; do sleep 1; done
+# Made here first: on Linux a folder created by a container belongs to root.
 rm -rf output/sample
-docker compose run --rm -T --no-deps -v "$ROOT/tests:/app/tests:ro" --entrypoint python app tests/sample_data.py /app/output/sample
 mkdir -p output/sample/docs
+docker compose run --rm -T --no-deps -v "$ROOT/tests:/app/tests:ro" --entrypoint python app tests/sample_data.py /app/output/sample
 docker compose exec -T db psql -q -U outreach -d outreach \
   -c "DROP DATABASE IF EXISTS outreach_sample WITH (FORCE)" -c "CREATE DATABASE outreach_sample"
 docker compose run -d --rm --no-deps --name outreach-sample -p 127.0.0.1:8001:8000 \

@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - run: cp .env.example .env
+      - run: cp .env.example .env && mkdir -p data output
       - run: docker compose build app
       - run: docker compose up -d --wait db
       - run: docker compose exec -T db psql -U outreach -c "CREATE DATABASE outreach_test"

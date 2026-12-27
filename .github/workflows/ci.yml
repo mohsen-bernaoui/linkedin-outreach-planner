@@ -23,3 +23,21 @@ jobs:
           node-version: 24
       - run: npm ci && npx playwright install --with-deps chromium && SAMPLE="$GITHUB_WORKSPACE/output/sample" npm test
         working-directory: web
+
+  publish:
+    name: Publish images
+    runs-on: ubuntu-latest
+    needs: [test]
+    if: github.event_name == 'push' && github.ref_name == github.event.repository.default_branch
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@v7
+      - run: echo "${{ secrets.GITHUB_TOKEN }}" | docker login ghcr.io -u "${{ github.actor }}" --password-stdin
+      # A buildx builder pushes its own layers; the runner's local images can make the registry refuse a push.
+      - run: docker buildx create --use
+      - run: |
+          prefix=ghcr.io/${GITHUB_REPOSITORY,,}
+          image=$prefix-app
+          docker buildx build --push --label org.opencontainers.image.source=https://github.com/$GITHUB_REPOSITORY -t $image:latest -t $image:$GITHUB_SHA .
